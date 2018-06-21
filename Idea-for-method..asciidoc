@@ -1,0 +1,2 @@
+Find a way for xxd to print just the hexadecimal representation of the image, preferably with no spaces or line numbers. Once this is complete, have a counter count every 4th character in the hexadecimal representation of the image and replace it with the next character of the hexadecimal representation of the message.
+
