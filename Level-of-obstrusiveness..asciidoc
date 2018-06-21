@@ -1,0 +1,1 @@
+There should be an option for the amount that the message can alter the image. This would only be useful for when the message is very large compared to the image, if a small message is used then it should default to the most secure.
